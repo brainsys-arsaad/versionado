@@ -131,18 +131,20 @@ El formato esta basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.
 ---
 
 ### Mejoras
-- [Deposito] - Se rediseña modulo de Layout.
-- [Deposito] - Se agrega filtro de producto en el modulo de pedido "Alta y Proceso".
-- [Deposito] - Se rediseña modulo de Kardex y se agrega en reporte Excel el dato de volumen.
-- [Deposito] - Se rediseñan las cargas de los detalles de pedidos y recepciones para que sea mas dinámica.
+- [Maestros] - Incorporación de una advertencia en el alta de lotes cuando la fecha de vencimiento ingresada es anterior a la fecha actual.
+- [Deposito] - Rediseño del módulo de Layout.
+- [Deposito] - Incorporación de un filtro por producto en el módulo de pedidos, en las opciones "Alta y Proceso".
+- [Deposito] - Rediseño del módulo de Kardex e incorporación del dato de volumen en el reporte Excel.
+- [Deposito] - Rediseño de la carga de detalles de pedidos y recepciones, agilizando y simplificando su gestión.
 - [Deposito] - Optimización de impresión de rótulos en Hoja de recepción, permitiendo imprimir dos rótulos por hoja para aprovechar mejor el espacio y reducir el consumo de papel.
-- [Deposito] - Se adaptan reportes Excel dentro del modulo de Consultas de Recepción para que tengan el dato de  numero de pedido de devolución en caso que corresponda.
+- [Deposito] - Adaptación de los reportes Excel del módulo de Consultas de Recepción, incorporando el número de pedido de devolución cuando corresponda.
 - [Deposito] - Incorporación de la impresión automática de un reporte con el detalle del ajuste, al finalizar el proceso de ajuste de stock.
 - [Deposito] - Optimización de la carga de reglas, agilizando la gestión de sus detalles e incorporando la sugerencia automática de la siguiente secuencia disponible.
-- [Deposito] - 
+- [Deposito] - Mejora de la consulta de pedidos, diferenciando los estados de las partes preparadas, despachadas, devueltas y canceladas. Se ajustan los reportes para reflejar dichos estados e incluir el usuario y la fecha de cancelación cuando corresponda.
+- [Deposito] - Mejora del mensaje de validación durante la preparación de pedidos, aclarando cuándo la cantidad solicitada no alcanza a completar una unidad de venta y, por lo tanto, no permite continuar con la preparación.
 
 ### Bugs
-- [Deposito] - Se soluciona etiqueta de ubicación 10x15 para que salga de forma horizontal.
+- [Deposito] - Corrección de la impresión de etiquetas de ubicación en formato 10x15, para que se impriman correctamente en orientación horizontal.
 - [Deposito] - Eliminación del mensaje de confirmación al salir del proceso de preparación, permitiendo cambiar de módulo directamente cuando no existen cambios pendientes.
 
 
