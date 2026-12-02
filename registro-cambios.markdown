@@ -6,6 +6,8 @@ navegacion:
     - nombre: "Pendiente de liberación"
       link: "registro-cambios#pendiente-de-liberación"
   versiones:
+  	- nombre: "2026.11.02"
+      link: "registro-cambios#20261005"
     - nombre: "2026.10.05"
       link: "registro-cambios#20261005"
     - nombre: "2026.08.20"
@@ -126,6 +128,9 @@ En este archivo se documentaran todo los cambios notables liberados en cada vers
 El formato esta basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/), y para el nombre de versión se utiliza la fecha de lazamiento de la misma en el formato **AAAA.MM.DD**.
 
 ## Pendiente de liberación
+---
+
+## 2026.11.02
 ---
 
 ### Mejoras
