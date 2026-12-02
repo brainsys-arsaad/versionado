@@ -6,7 +6,7 @@ navegacion:
     - nombre: "Pendiente de liberación"
       link: "registro-cambios#pendiente-de-liberación"
 versiones:
-  	- nombre: "2026.11.02"
+    - nombre: "2026.11.02"
       link: "registro-cambios#20261102"
     - nombre: "2026.10.05"
       link: "registro-cambios#20261005"
