@@ -146,7 +146,8 @@ El formato esta basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.
 ### Bugs
 - [Deposito] - Corrección de la impresión de etiquetas de ubicación en formato 10x15, para que se impriman correctamente en orientación horizontal.
 - [Deposito] - Eliminación del mensaje de confirmación al salir del proceso de preparación, permitiendo cambiar de módulo directamente cuando no existen cambios pendientes.
-
+- [Deposito] - Corrección de la lógica de aplicación de reglas de almacenaje, evitando el mensaje de "conjunto de la regla insuficiente" cuando existen posiciones disponibles para completar la recepción, contemplando la distribución de mercadería entre distintas zonas y posiciones según la capacidad disponible.
+- [Deposito] - Corrección de la aplicación de reglas de almacenaje al dar de baja una regla y generar una nueva con la misma asignación, evitando que el sistema continúe utilizando la regla anterior y asegurando que se aplique la nueva configuración.
 
 ## 2026.11.02
 ---
