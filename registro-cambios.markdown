@@ -142,12 +142,15 @@ El formato esta basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.
 - [Deposito] - Optimización de la carga de reglas, agilizando la gestión de sus detalles e incorporando la sugerencia automática de la siguiente secuencia disponible.
 - [Deposito] - Mejora de la consulta de pedidos, diferenciando los estados de las partes preparadas, despachadas, devueltas y canceladas. Se ajustan los reportes para reflejar dichos estados e incluir el usuario y la fecha de cancelación cuando corresponda.
 - [Deposito] - Mejora del mensaje de validación durante la preparación de pedidos, aclarando cuándo la cantidad solicitada no alcanza a completar una unidad de venta y, por lo tanto, no permite continuar con la preparación.
+- [Deposito] - Incorporación de un nuevo módulo de Control de Bultos, con una lógica de identificación automática de pedidos a partir del escaneo de productos, agilizando el cierre del control cuando se identifica un pedido de un único producto y permitiendo determinar progresivamente el pedido correspondiente cuando existen múltiples candidatos.
+- [Deposito] - Incorporación de un nuevo módulo de Alta de Mini Globales, permitiendo gestionar su generación desde el sistema.
 
 ### Bugs
 - [Deposito] - Corrección de la impresión de etiquetas de ubicación en formato 10x15, para que se impriman correctamente en orientación horizontal.
 - [Deposito] - Eliminación del mensaje de confirmación al salir del proceso de preparación, permitiendo cambiar de módulo directamente cuando no existen cambios pendientes.
 - [Deposito] - Corrección de la lógica de aplicación de reglas de almacenaje, evitando el mensaje de "conjunto de la regla insuficiente" cuando existen posiciones disponibles para completar la recepción, contemplando la distribución de mercadería entre distintas zonas y posiciones según la capacidad disponible.
 - [Deposito] - Corrección de la aplicación de reglas de almacenaje al dar de baja una regla y generar una nueva con la misma asignación, evitando que el sistema continúe utilizando la regla anterior y asegurando que se aplique la nueva configuración.
+- [Deposito] - Incorporación de la lógica de preparación de productos relacionados, permitiendo que, ante la falta de stock del producto solicitado, el sistema realice el picking de un producto sustituto previamente relacionado.
 
 ## 2026.11.02
 ---
