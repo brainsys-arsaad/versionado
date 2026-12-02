@@ -130,6 +130,22 @@ El formato esta basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.
 ## Pendiente de liberación
 ---
 
+### Mejoras
+- [Deposito] - Se rediseña modulo de Layout.
+- [Deposito] - Se agrega filtro de producto en el modulo de pedido "Alta y Proceso".
+- [Deposito] - Se rediseña modulo de Kardex y se agrega en reporte Excel el dato de volumen.
+- [Deposito] - Se rediseñan las cargas de los detalles de pedidos y recepciones para que sea mas dinámica.
+- [Deposito] - Optimización de impresión de rótulos en Hoja de recepción, permitiendo imprimir dos rótulos por hoja para aprovechar mejor el espacio y reducir el consumo de papel.
+- [Deposito] - Se adaptan reportes Excel dentro del modulo de Consultas de Recepción para que tengan el dato de  numero de pedido de devolución en caso que corresponda.
+- [Deposito] - Incorporación de la impresión automática de un reporte con el detalle del ajuste, al finalizar el proceso de ajuste de stock.
+- [Deposito] - Optimización de la carga de reglas, agilizando la gestión de sus detalles e incorporando la sugerencia automática de la siguiente secuencia disponible.
+- [Deposito] - 
+
+### Bugs
+- [Deposito] - Se soluciona etiqueta de ubicación 10x15 para que salga de forma horizontal.
+- [Deposito] - Eliminación del mensaje de confirmación al salir del proceso de preparación, permitiendo cambiar de módulo directamente cuando no existen cambios pendientes.
+
+
 ## 2026.11.02
 ---
 
